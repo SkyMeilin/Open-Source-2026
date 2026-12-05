@@ -17,7 +17,7 @@ const basePlugins = () => [
   html(),
   json(),
   nodeResolve({
-    extensions: ['.ts', '.tsx', '.js', '.jsx', '.json'],
+    extensions: ['.ts', '.tsx', '.js', '.jsx', ´.jpeg´, '.json'],
   }),
   commonjs({
     ignoreDynamicRequires: true,
